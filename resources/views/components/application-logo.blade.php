@@ -1,0 +1,1 @@
+<img src="{{asset('logo/w-logo-1.png')}}" width="100px">
